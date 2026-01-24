@@ -3,9 +3,13 @@
 We are a new indie/alternative rock band based in Columbus, OH. Our first single "Sheep's Clothing" is out now (January 2026)!
 
 Members:
+
 Zigrid Harmon - vocals
-Nicholas Holcman - guitar
+
+Nick Holcman - guitar
+
 Joan Johnson - bass, backing vocals
+
 Kiley Burkhart - drums
 
 [Follow us](https://hyperfollow.com/lavenderlover) to stay in touch!
