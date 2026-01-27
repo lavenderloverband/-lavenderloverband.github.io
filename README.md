@@ -4,6 +4,8 @@ We are a new indie/alternative rock band based in Columbus, OH.
 
 Our first single "Sheep's Clothing" is out now (January 2026) on our [Bandcamp](https://lavenderlover.bandcamp.com/track/sheeps-clothing) page and all major streaming services!
 
+[Follow us](https://hyperfollow.com/lavenderlover) to stay in touch!
+
 ---
 
 Members:
@@ -15,7 +17,3 @@ Nick Holcman - guitar
 Joan Johnson - bass, backing vocals
 
 Kiley Burkhart - drums
-
----
-
-[Follow us](https://hyperfollow.com/lavenderlover) to stay in touch!
