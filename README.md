@@ -1,4 +1,4 @@
-<a href="https://i.imgur.com/QewchWI.jpeg"><img src="https://i.imgur.com/QewchWI.jpeg" style="width: 500px; max-width: 100%; height: auto" title="Lavender Lover logo" />
+<a href="https://i.imgur.com/subx5z9.jpeg"><img src="https://i.imgur.com/subx5z9.jpeg" style="width: 500px; max-width: 100%; height: auto" title="Lavender Lover logo" />
 
 We are a new indie/alternative rock band based in Columbus, OH. 
 
